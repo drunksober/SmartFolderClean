@@ -1,0 +1,1 @@
+"""Agentic folder cleanup package."""

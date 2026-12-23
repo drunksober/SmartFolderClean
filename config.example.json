@@ -1,0 +1,31 @@
+{
+  "profile": "smartsort",
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "base_url": "",
+    "enabled": true
+  },
+  "smartsort_categories": [
+    "Finance_and_Bills",
+    "Travel_and_Bookings",
+    "Work_and_Projects",
+    "Health_and_Medical",
+    "Tax_and_Legal",
+    "Identity_and_KYC",
+    "Study_and_Reading",
+    "Shopping_and_Receipts"
+  ],
+  "custom_rules": {
+    "Acme_Corp": ["acme corp", "acme.example"]
+  },
+  "watched_folders": ["Downloads", "Desktop"],
+  "read_file_contents": true,
+  "organize_existing_folders": false,
+  "whatsapp_media_folder": "WhatsApp_Media",
+  "photos_folder": "Photos",
+  "screenshots_folder": "Screenshots_and_Recordings",
+  "duplicate_action": "review",
+  "learned_overrides": {}
+}

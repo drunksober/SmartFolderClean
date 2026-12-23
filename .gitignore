@@ -1,0 +1,22 @@
+# Manifests & local runtime state
+.cleanup_manifests/
+plans/
+logs/
+.env
+*.env
+.env.build
+config.json
+
+# Packaging & build artifacts
+dist/
+build/
+.build-venv/
+*.spec
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
